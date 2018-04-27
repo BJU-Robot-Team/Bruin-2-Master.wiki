@@ -63,5 +63,5 @@ auto subscriber = handle.subscribe("Topic-name", queueSize, callback);
 ros::spin();
 ```
 
-# State Machiine
+# State Machine
 The state machine contains the primary code that we've written, and it decides how to drive based on what state it's in.  It still needs a lot of work, and perhaps a full rewrite. We also need good documentation about how it works.
