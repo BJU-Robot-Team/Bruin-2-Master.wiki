@@ -37,3 +37,31 @@ ros::NodeHandle handle;
 // the true determines whether new subscribers will receive messages that have already been published
 pub = handle.advertise<MessageType>("Topic-name", 1, true);
 ```
+
+## Subscribers
+An ROS Subscriber defines a subscription to a topic, which responds to messages in a topic. You can either listen for a single message with:
+```C++
+// waits for up to 5 seconds for a message on this topic
+auto msg = ros::topic::waitForMessage<MessageType> ("Topic-name", ros::Duration(5));
+// wait for the message
+ros::spinOnce();
+if (relay_msg == NULL) {
+    // no message
+} else {
+    // get one of the attributes of the message, defined in the .msg file
+    string state = msg->state;
+}
+```
+Or you can subscribe permanently and be called whenever a message comes in:
+```C++
+// must be declared after ros::init has been called. You can't have this as a global variable
+ros::NodeHandle handle;
+
+// need to assign this to a variable, and when the variable goes out of scope, we unsubscribe
+auto subscriber = handle.subscribe("Topic-name", queueSize, callback);
+// just sit in a loop until the program exits.
+ros::spin();
+```
+
+# State Machiine
+The state machine contains the primary code that we've written, and it decides how to drive based on what state it's in.  It still needs a lot of work, and perhaps a full rewrite. We also need good documentation about how it works.
