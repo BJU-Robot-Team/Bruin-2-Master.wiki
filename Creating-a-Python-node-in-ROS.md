@@ -32,10 +32,20 @@ It should be about line 23
 You'll want a package inside the `src` folder that contains a `main.py`. For example: `src > relay_board > main.py`. Note that the `main.py` must be marked executable and contain the `#!/usr/bin/env python` line.
 
 ## Importing Messages
-`from bruin2_msgs.msg import <MsgName>`.
+```python
+from bruin2_msgs.msg import <MsgName>
+```
 
 ## Publishers
-`pub = rospy.Publisher("<TopicName>", <MsgName>, queue_size=10)`
+```python
+pub = rospy.Publisher("<TopicName>", <MsgName>, queue_size=10)
+pub.publish(<MsgName>(arg1, arg2, . . . ))
+# or
+pub.publish(arg1, arg2, . . . )
+# where arg1, arg2, . . . are the variables defined by the msg file
+```
 
 ## Subscribers
-`rospy.Subscriber("<TopicName>", <MsgName>, callbackFunction)`
+```python
+rospy.Subscriber("<TopicName>", <MsgName>, callbackFunction)
+```
