@@ -6,7 +6,8 @@ The master repository for the Bob Jones University Bruin 2 autonomous vehicle
 1. [VMWare](https://my.vmware.com/en/web/vmware/free#desktop_end_user_computing/vmware_workstation_player/14_0) or some other hypervisor, or if running natively, no hypervisor is needed
 2. [Ubuntu](https://www.ubuntu.com/download/desktop) or some other Debian-based Linux
 3. [VS Code](https://code.visualstudio.com/) or some other code editor
-4. git: `sudo apt install git`
+4. git: `sudo apt install git`  
+5. Ubuntu 16.04 (xenial)
 
 ## Setup
 - Clone the repo: `cd ~ && git clone https://github.com/BJU-Robot-Team/Bruin-2-Master.git bruin_2_code`
