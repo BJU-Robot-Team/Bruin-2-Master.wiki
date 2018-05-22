@@ -19,8 +19,8 @@ The master repository for the Bob Jones University Bruin 2 autonomous vehicle
 The Bruin-2 Robot is built on a golf cart frame with several important electronic pieces that help control it
 ## Electronic components
 ### Sensors
-- GPS: connected over serial at 4800 baud
-- Compass: connected over serial at 19200 baud
+- [GPS](http://web.archive.org/web/20170430224739/http://usglobalsat.com/s-172-bu-353-s4-support.aspx): connected over serial at 4800 baud
+- [Compass](http://www.ocean-server.com/compass.html): - OS5000-US connected over serial at 19200 baud
 - Camera: connected over USB
 - LIDAR: connected over USB. Not currently connected to anything
 
